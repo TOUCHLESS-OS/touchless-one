@@ -1,3 +1,2 @@
-# touchless-one
-Next-generation gesture-controlled web OS
-index.html
+# Touchless-One
+Next-generation gesture-controlled web os
