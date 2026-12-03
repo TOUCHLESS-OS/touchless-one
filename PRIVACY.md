@@ -67,7 +67,7 @@ Updated policies will be published through the official website or GitHub reposi
 ## 14. Contact
 
 For privacy questions or account deletion requests, contact TOUCHLESS OS. Use the official repository to request a private contact channel if needed. Do not publish personal information in public GitHub Issues.
-
+- For Contact : email:-mrmine5566@gmail.com
 - Website: https://touchless-os.github.io/touchless-one/
 - Repository: https://github.com/TOUCHLESS-OS/touchless-one
 
